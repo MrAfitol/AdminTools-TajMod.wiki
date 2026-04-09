@@ -40,7 +40,7 @@ Drops a specified item.
 dropitem <playerId> <itemId> [quantity]
 ```
 
-[ItemIds List](url)
+[ItemIds List](https://github.com/MrAfitol/AdminTools-TajMod/wiki/ItemIds-List)
 
 **Example:**
 
@@ -60,7 +60,7 @@ Drops an item with custom size values.
 dropsize <playerId> <itemId> <x> <y> <z>
 ```
 
-[ItemIds List](url)
+[ItemIds List](https://github.com/MrAfitol/AdminTools-TajMod/wiki/ItemIds-List)
 
 **Example:**
 
@@ -143,7 +143,7 @@ Spawns a ragdoll at the player position with given parameters.
 spawnragdoll <playerId> <className> <name> <amount>
 ```
 
-[ClassName List](url)
+[ClassName List](https://github.com/MrAfitol/AdminTools-TajMod/wiki/ClassName-List)
 
 **Example:**
 
